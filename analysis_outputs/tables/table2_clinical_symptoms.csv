@@ -1,0 +1,12 @@
+symptom,label,yes_n,yes_percent
+clinical_symptom_death_or_suicide_thoughts,Death / suicide thoughts,18,29.508196721311474
+clinical_symptom_self_harm_thoughts,Self-harm thoughts,41,67.21311475409836
+clinical_symptom_feelings_of_worthlessness,Feelings of worthlessness,48,78.68852459016394
+clinical_symptom_focus_on_negative_aspects,Focus on negative aspects,48,78.68852459016394
+clinical_symptom_concentration_difficulty,Difficulty concentrating,48,78.68852459016394
+clinical_symptom_loss_of_energy,Loss of energy,49,80.32786885245902
+clinical_symptom_appetite_change,Appetite change,50,81.9672131147541
+clinical_symptom_persistent_sadness_low_mood,Persistent sadness / low mood,50,81.9672131147541
+clinical_symptom_depressed_mood,Depressed mood,51,83.60655737704919
+clinical_symptom_sleep_disturbance,Sleep disturbance,53,86.88524590163934
+clinical_symptom_loss_of_interest_or_pleasure,Loss of interests / pleasure,54,88.52459016393442

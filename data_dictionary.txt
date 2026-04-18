@@ -1,0 +1,141 @@
+Data dictionary for 61 sample size_mapped.csv
+
+This file explains what each column means and how coded values are encoded.
+
+1) Personal record
+- patient_no: Patient number
+- age: Age of participant
+- sex: Gender of participant
+  - 1 = Male
+  - 2 = Female
+- residence: Address of participant
+  - 1 = Chandananth
+  - 2 = Tatopani
+  - 3 = Patarashi
+  - 4 = Gauthichour
+  - 5 = Tila
+  - 6 = Hima
+  - 7 = Kanakasundari
+- educational_status: Educational status
+  - 0 = Illiterate
+  - 1 = Literate
+- marital_status: Marital status
+  - 1 = Married
+  - 2 = Unmarried
+  - 3 = Divorced
+- religion: Religion
+  - 1 = Hinduism
+  - 2 = Buddhism
+  - 3 = Christianity
+  - 4 = Muslim
+  - 5 = Others
+- occupation: Occupation
+  - 1 = Business
+  - 2 = Service
+  - 3 = Student
+  - 4 = Housewife
+  - 5 = Agriculture
+- family_history_of_depression: Family history of depression
+  - 0 = No
+  - 1 = Yes
+- reason_for_depression: Main reason for depression
+  - 0 = Others
+  - 1 = Family history
+  - 2 = Aloneliness
+  - 3 = Stressful events
+  - 4 = Pregnancy
+
+2) Clinical characteristics of depression
+Each clinical_symptom_* column is binary:
+  - 0 = No
+  - 1 = Yes
+
+- clinical_symptom_persistent_sadness_low_mood
+- clinical_symptom_loss_of_interest_or_pleasure
+- clinical_symptom_loss_of_energy
+- clinical_symptom_sleep_disturbance
+- clinical_symptom_appetite_change
+- clinical_symptom_depressed_mood
+- clinical_symptom_feelings_of_worthlessness
+- clinical_symptom_focus_on_negative_aspects
+- clinical_symptom_concentration_difficulty
+- clinical_symptom_self_harm_thoughts
+- clinical_symptom_death_or_suicide_thoughts
+
+3) Antidepressant treatment
+- antidepressant_used: Name of antidepressant used
+- antidepressant_dose_mg: Dose of antidepressant in mg
+
+4) Antidepressant Side Effects Checklist (ASEC)
+Each asec_* column is scored as:
+  - 0 = Absent
+  - 1 = Mild
+  - 2 = Moderate
+  - 3 = Severe
+
+- asec_dry_mouth
+- asec_drowsiness
+- asec_insomnia
+- asec_blurred_vision
+- asec_headache
+- asec_constipation
+- asec_diarrhoea
+- asec_increased_appetite
+- asec_decreased_appetite
+- asec_nausea_or_vomiting
+- asec_urination_problem
+- asec_sexual_function_problem
+- asec_palpitation
+- asec_lightheaded_on_standing
+- asec_room_spinning
+- asec_sweating
+- asec_increased_body_temperature
+- asec_tremor
+- asec_disorientation
+- asec_yawning
+- asec_weight_gain
+- asec_other_symptoms: free text comment for any other symptoms
+
+5) Medication adherence (MMAS)
+For these items, the saved codes are:
+  - 0 = Yes
+  - 1 = No
+
+- mmas_forget_medicine
+- mmas_missed_days
+- mmas_cut_back_without_telling_doctor
+- mmas_forget_to_bring_medicine
+- mmas_took_medicine_yesterday
+- mmas_stop_when_symptoms_controlled
+- mmas_hassled_about_treatment_plan
+- mmas_difficulty_remembering_all_medicine
+
+6) Derived category variables
+These are grouped or categorized variables derived from the original responses.
+
+- age_group
+  - 1 = 15-29
+  - 2 = 30-44
+  - 3 = 45-59
+- residence_category
+  - 1 = Urban
+  - 2 = Rural
+- religion_category
+  - 1 = Hindu
+  - 2 = Other than hindu
+- occupation_category
+  - 1 = Agriculture
+  - 2 = Other than Agriculture
+- reason_for_depression_category
+  - 1 = Stressful Event
+  - 2 = Other than Stressful event
+- depression_severity_category
+  - 1 = Mild
+  - 2 = Moderate
+  - 3 = Severe
+  - 4 = Sub-threshold / other category as stored in the dataset
+
+Notes
+- The dataset was converted from an SPSS .sav file.
+- Some original labels contain spelling variations from the source file.
+- If needed, values can also be converted from numeric codes to human-readable text in the CSV itself.

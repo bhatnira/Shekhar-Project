@@ -1,0 +1,12 @@
+variable,level,n,percent
+antidepressant_used,Escitalopram,34,55.73770491803278
+antidepressant_used,Fluoxetine,7,11.475409836065573
+antidepressant_used,Mirtazapine,6,9.836065573770492
+antidepressant_used,Escitalopram  and Mirtazapine,3,4.918032786885246
+antidepressant_used,Escitalopram  and Amitriptyline,3,4.918032786885246
+antidepressant_used,Sertraline,2,3.278688524590164
+antidepressant_used,Venlafaxine,2,3.278688524590164
+antidepressant_used,Sertraline and Mirtazapine,1,1.639344262295082
+antidepressant_used,Dothiepin,1,1.639344262295082
+antidepressant_used,Amitriptyline,1,1.639344262295082
+antidepressant_used,Duloxetine,1,1.639344262295082

@@ -1,0 +1,6 @@
+variable,summary,median [IQR]
+age,38.9 ± 10.3,"39.0 [31.0, 48.0]"
+antidepressant_dose_mg,20.5 ± 23.4,"10.0 [10.0, 20.0]"
+depression_severity_score,8.4 ± 2.7,"9.0 [7.0, 10.0]"
+side_effect_burden,20.3 ± 8.3,"19.0 [14.0, 27.0]"
+nonadherence_burden,5.7 ± 1.9,"6.0 [4.0, 7.0]"

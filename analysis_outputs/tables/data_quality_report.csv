@@ -1,0 +1,7 @@
+check,value,status
+rows,61,PASS
+columns,69,PASS
+missing required columns,none,PASS
+duplicate patient_no,1,WARN
+age range,19.0 to 55.0,PASS
+severity score range,2.0 to 11.0,PASS

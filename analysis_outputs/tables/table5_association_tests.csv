@@ -1,0 +1,8 @@
+outcome,grouping,test,statistic,p_value,effect_size,effect_name,n_groups,p_adj
+side_effect_burden,sex_label,Mann-Whitney U,358.5,0.41714419292364346,0.14903846153846145,Cliff's delta,2,0.9935844763720246
+depression_severity_score,family_history_label,Mann-Whitney U,157.0,0.4680898234622406,-0.1693121693121693,Cliff's delta,2,0.9935844763720246
+side_effect_burden,family_history_label,Mann-Whitney U,158.5,0.496575572740959,-0.1613756613756614,Cliff's delta,2,0.9935844763720246
+depression_severity_score,residence_category_label,Mann-Whitney U,440.5,0.7572896844087259,0.04880952380952386,Cliff's delta,2,0.9935844763720246
+depression_severity_score,age_group_label,Kruskal-Wallis,0.3284087477308938,0.848568578916636,-0.028820538832225972,epsilon-squared,3,0.9935844763720246
+depression_severity_score,sex_label,Mann-Whitney U,302.5,0.8718153450094701,-0.03044871794871795,Cliff's delta,2,0.9935844763720246
+sex vs family_history,sex_label × family_history_label,Chi-square,6.46537104870445e-05,0.9935844763720246,0.0010295129398070904,Cramer's V,4,0.9935844763720246

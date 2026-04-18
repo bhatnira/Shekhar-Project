@@ -1,0 +1,17 @@
+variable,level,n,percent
+sex_label,Male,13,21.311475409836063
+sex_label,Female,48,78.68852459016394
+sex_label,Other,0,0.0
+age_group_label,15–29,13,21.311475409836063
+age_group_label,30–44,27,44.26229508196721
+age_group_label,45–59,21,34.42622950819672
+residence_category_label,Urban,21,34.42622950819672
+residence_category_label,Rural,40,65.57377049180327
+religion_category_label,Hindu,56,91.80327868852459
+religion_category_label,Other than Hindu,5,8.19672131147541
+occupation_category_label,Agriculture,43,70.49180327868852
+occupation_category_label,Other than Agriculture,18,29.508196721311474
+family_history_label,Yes,7,11.475409836065573
+family_history_label,No,54,88.52459016393442
+reason_for_depression_category_label,Stressful event,51,83.60655737704919
+reason_for_depression_category_label,Other than stressful event,10,16.39344262295082

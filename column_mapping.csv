@@ -1,0 +1,60 @@
+original_column,mapped_column,questionnaire_section
+PN,patient_no,Personal record
+Age,age,Personal record
+Sex,sex,Personal record
+Residence,residence,Personal record
+EduStatus,educational_status,Personal record
+MariStatus,marital_status,Personal record
+Religious,religion,Personal record
+Occupation,occupation,Personal record
+FHOD,family_history_of_depression,Personal record
+ReasonFOD,reason_for_depression,Personal record
+CFOD_1,clinical_symptom_persistent_sadness_low_mood,Clinical characteristics of depression
+CFOD_2,clinical_symptom_loss_of_interest_or_pleasure,Clinical characteristics of depression
+CFOD_3,clinical_symptom_loss_of_energy,Clinical characteristics of depression
+CFOD_4,clinical_symptom_sleep_disturbance,Clinical characteristics of depression
+CFOD_5,clinical_symptom_appetite_change,Clinical characteristics of depression
+CFOD_6,clinical_symptom_depressed_mood,Clinical characteristics of depression
+CFOD_7,clinical_symptom_feelings_of_worthlessness,Clinical characteristics of depression
+CFOD_8,clinical_symptom_focus_on_negative_aspects,Clinical characteristics of depression
+CFOD_9,clinical_symptom_concentration_difficulty,Clinical characteristics of depression
+CFOD_10,clinical_symptom_self_harm_thoughts,Clinical characteristics of depression
+CFOD_11,clinical_symptom_death_or_suicide_thoughts,Clinical characteristics of depression
+AntiDD,antidepressant_used,Antidepressant used / dose
+Dose,antidepressant_dose_mg,Antidepressant used / dose
+ASEC_1,asec_dry_mouth,ASEC side-effects checklist
+ASEC_2,asec_drowsiness,ASEC side-effects checklist
+ASEC_3,asec_insomnia,ASEC side-effects checklist
+ASEC_4,asec_blurred_vision,ASEC side-effects checklist
+ASEC_5,asec_headache,ASEC side-effects checklist
+ASEC_6,asec_constipation,ASEC side-effects checklist
+ASEC_7,asec_diarrhoea,ASEC side-effects checklist
+ASEC_8,asec_increased_appetite,ASEC side-effects checklist
+ASEC_9,asec_decreased_appetite,ASEC side-effects checklist
+ASEC_10,asec_nausea_or_vomiting,ASEC side-effects checklist
+ASEC_11,asec_urination_problem,ASEC side-effects checklist
+ASEC_12,asec_sexual_function_problem,ASEC side-effects checklist
+ASEC_13,asec_palpitation,ASEC side-effects checklist
+ASEC_14,asec_lightheaded_on_standing,ASEC side-effects checklist
+ASEC_15,asec_room_spinning,ASEC side-effects checklist
+ASEC_16,asec_sweating,ASEC side-effects checklist
+ASEC_17,asec_increased_body_temperature,ASEC side-effects checklist
+ASEC_18,asec_tremor,ASEC side-effects checklist
+ASEC_19,asec_disorientation,ASEC side-effects checklist
+ASEC_20,asec_yawning,ASEC side-effects checklist
+ASEC_21,asec_weight_gain,ASEC side-effects checklist
+ASEC_other,asec_other_symptoms,ASEC side-effects checklist
+MMAS_1,mmas_forget_medicine,Medication adherence (MMAS)
+MMAS_2,mmas_missed_days,Medication adherence (MMAS)
+MMAS_3,mmas_cut_back_without_telling_doctor,Medication adherence (MMAS)
+MMAS_4,mmas_forget_to_bring_medicine,Medication adherence (MMAS)
+MMAS_5,mmas_took_medicine_yesterday,Medication adherence (MMAS)
+MMAS_6,mmas_stop_when_symptoms_controlled,Medication adherence (MMAS)
+MMAS_7,mmas_hassled_about_treatment_plan,Medication adherence (MMAS)
+MMS_8,mmas_difficulty_remembering_all_medicine,Medication adherence (MMAS)
+AgeCat,age_group,Derived category variable
+AddressCat,residence_category,Derived category variable
+ReligiousCat,religion_category,Derived category variable
+OccupationCat,occupation_category,Derived category variable
+ReasonFODCat,reason_for_depression_category,Derived category variable
+LevelofDepressionCat,depression_severity_category,Derived category variable
